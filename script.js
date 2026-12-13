@@ -71,6 +71,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const heroReflectionImage = document.getElementById('heroReflectionImage');
   const prevFleetBtn = document.getElementById('prevFleetBtn');
   const nextFleetBtn = document.getElementById('nextFleetBtn');
+  const mobilePrevBtn = document.getElementById('mobilePrevBtn');
+  const mobileNextBtn = document.getElementById('mobileNextBtn');
+  const mobileSliderTag = document.getElementById('mobileSliderTag');
+  const mobileSliderDots = document.querySelectorAll('#mobileSliderDots .slider-dot');
 
   function renderSlide(idx) {
     const item = fleetSlides[idx];
@@ -80,6 +84,15 @@ document.addEventListener('DOMContentLoaded', () => {
     switcherThumb.src = item.thumb;
     switcherThumb.alt = item.alt;
     switcherThumb.classList.toggle('is-contain', item.contain);
+
+    if (mobileSliderTag) {
+      mobileSliderTag.textContent = item.tag;
+    }
+    mobileSliderDots.forEach((dot, i) => {
+      const active = i === idx;
+      dot.classList.toggle('is-active', active);
+      dot.setAttribute('aria-selected', String(active));
+    });
 
     if (heroMainImage) {
       heroMainImage.style.opacity = '0';
@@ -97,10 +110,17 @@ document.addEventListener('DOMContentLoaded', () => {
   if (prevFleetBtn && nextFleetBtn) {
     let autoSlideTimer = null;
     const switcherCard = document.querySelector('.hero-switcher-card');
+    const mobileSlider = document.querySelector('.hero-mobile-slider');
+    const heroStage = document.querySelector('.hero-stage');
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     const nextSlide = () => {
       currentSlide = (currentSlide + 1) % fleetSlides.length;
+      renderSlide(currentSlide);
+    };
+
+    const prevSlide = () => {
+      currentSlide = (currentSlide - 1 + fleetSlides.length) % fleetSlides.length;
       renderSlide(currentSlide);
     };
 
@@ -121,8 +141,7 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     prevFleetBtn.addEventListener('click', () => {
-      currentSlide = (currentSlide - 1 + fleetSlides.length) % fleetSlides.length;
-      renderSlide(currentSlide);
+      prevSlide();
       restartAutoSlide();
     });
 
@@ -131,12 +150,62 @@ document.addEventListener('DOMContentLoaded', () => {
       restartAutoSlide();
     });
 
-    if (switcherCard) {
-      switcherCard.addEventListener('mouseenter', stopAutoSlide);
-      switcherCard.addEventListener('mouseleave', startAutoSlide);
-      switcherCard.addEventListener('focusin', stopAutoSlide);
-      switcherCard.addEventListener('focusout', startAutoSlide);
+    if (mobilePrevBtn) {
+      mobilePrevBtn.addEventListener('click', () => {
+        prevSlide();
+        restartAutoSlide();
+      });
     }
+
+    if (mobileNextBtn) {
+      mobileNextBtn.addEventListener('click', () => {
+        nextSlide();
+        restartAutoSlide();
+      });
+    }
+
+    mobileSliderDots.forEach((dot) => {
+      dot.addEventListener('click', () => {
+        const idx = parseInt(dot.dataset.slide, 10);
+        if (!Number.isNaN(idx)) {
+          currentSlide = idx;
+          renderSlide(currentSlide);
+          restartAutoSlide();
+        }
+      });
+    });
+
+    // Touch swipe support for mobile hero slider
+    if (heroStage) {
+      let touchStartX = 0;
+      heroStage.addEventListener(
+        'touchstart',
+        (e) => {
+          touchStartX = e.changedTouches[0].clientX;
+        },
+        { passive: true }
+      );
+      heroStage.addEventListener(
+        'touchend',
+        (e) => {
+          const deltaX = e.changedTouches[0].clientX - touchStartX;
+          if (Math.abs(deltaX) > 40) {
+            if (deltaX < 0) nextSlide();
+            else prevSlide();
+            restartAutoSlide();
+          }
+        },
+        { passive: true }
+      );
+    }
+
+    [switcherCard, mobileSlider].forEach((el) => {
+      if (!el) return;
+      el.addEventListener('mouseenter', stopAutoSlide);
+      el.addEventListener('mouseleave', startAutoSlide);
+      el.addEventListener('focusin', stopAutoSlide);
+      el.addEventListener('focusout', startAutoSlide);
+    });
 
     startAutoSlide();
   }
@@ -275,6 +344,11 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  // Prefill from ?service=&equipment= (quote links on other pages)
+  const params = new URLSearchParams(window.location.search);
+  if (serviceSelect && params.get('service')) serviceSelect.value = params.get('service');
+  if (equipmentInput && params.get('equipment')) equipmentInput.value = params.get('equipment');
 
   // 5. FAQ Accordion
   const faqItems = document.querySelectorAll('.faq-item');

@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Infrastructure &amp; Heavy Equipment Support India | Pearlwyn Infra</title>
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/png" href="favicon-32.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <meta name="description" content="Kerala-based Pearlwyn Infra provides infrastructure project support, heavy equipment deployment and utility solutions across India." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -24,11 +27,6 @@
         <a href="mailto:info@pearlwyninfra.com" class="ubar-item">
           <i data-lucide="mail" aria-hidden="true"></i>
           <span>info@pearlwyninfra.com</span>
-        </a>
-        <span class="ubar-sep" aria-hidden="true"></span>
-        <a href="#contact" class="ubar-item">
-          <i data-lucide="message-circle" aria-hidden="true"></i>
-          <span>WhatsApp</span>
         </a>
       </div>
       <div class="ubar-right">
@@ -52,12 +50,10 @@
       </a>
 
       <nav class="main-nav" aria-label="Primary navigation">
-        <a href="#about" class="nav-link">About</a>
-        <a href="#services" class="nav-link">Services</a>
-        <a href="#fleet" class="nav-link">Fleet</a>
-        <a href="#process" class="nav-link">Process</a>
-        <a href="#faq" class="nav-link">FAQ</a>
-        <a href="#contact" class="nav-link">Contact</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="fleet-equipment.html" class="nav-link">Equipments</a>
+        <a href="contact.html" class="nav-link">Contact</a>
       </nav>
 
       <div class="nav-actions">
@@ -71,13 +67,11 @@
     <!-- Mobile Navigation Drawer -->
     <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
       <div class="mobile-drawer-inner">
-        <a href="#about" class="mobile-link">About Us</a>
-        <a href="#services" class="mobile-link">Services</a>
-        <a href="#fleet" class="mobile-link">Fleet &amp; Equipment</a>
-        <a href="#process" class="mobile-link">How We Work</a>
-        <a href="#faq" class="mobile-link">FAQ</a>
-        <a href="#contact" class="mobile-link">Contact Us</a>
-        <a href="#contact" class="btn-pill btn-orange mobile-cta">Request a Quote</a>
+        <a href="about.html" class="mobile-link">About Us</a>
+        <a href="services.html" class="mobile-link">Services</a>
+        <a href="fleet-equipment.html" class="mobile-link">Fleet &amp; Equipment</a>
+        <a href="contact.html" class="mobile-link">Contact Us</a>
+        <a href="contact.html#enquiry" class="btn-pill btn-orange mobile-cta">Request a Quote</a>
       </div>
     </div>
   </header>
@@ -95,7 +89,7 @@
         <!-- Floating Obsidian Pill Badges -->
         <div class="hero-pill hero-pill-left">
           <span class="pill-dot"></span>
-          <span>KERALA HQ · PAN-INDIA</span>
+          <span>24/7 SITE DELIVERY</span>
         </div>
 
         <div class="hero-pill hero-pill-right">
@@ -121,21 +115,40 @@
           />
         </div>
 
+        <!-- Mobile Normal Slider Controls (visible on mobile instead of switcher card) -->
+        <div class="hero-mobile-slider" aria-label="Equipment slider controls">
+          <button type="button" class="switcher-btn" id="mobilePrevBtn" aria-label="Previous equipment">
+            <i data-lucide="arrow-left" aria-hidden="true"></i>
+          </button>
+          <div class="mobile-slider-center">
+            <span class="mobile-slider-title" id="mobileSliderTag">HEAVY EXCAVATORS</span>
+            <div class="mobile-slider-dots" id="mobileSliderDots" role="tablist" aria-label="Select machinery">
+              <button type="button" class="slider-dot is-active" data-slide="0" aria-label="Heavy Excavators" aria-selected="true"></button>
+              <button type="button" class="slider-dot" data-slide="1" aria-label="BharatBenz Tippers" aria-selected="false"></button>
+              <button type="button" class="slider-dot" data-slide="2" aria-label="Breaker Attachments" aria-selected="false"></button>
+              <button type="button" class="slider-dot" data-slide="3" aria-label="Manlifts &amp; Platforms" aria-selected="false"></button>
+            </div>
+          </div>
+          <button type="button" class="switcher-btn" id="mobileNextBtn" aria-label="Next equipment">
+            <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </button>
+        </div>
+
         <!-- Bottom 3-Column Bento Row -->
         <div class="hero-bottom-grid">
           <div class="hero-headline-col">
-            <span class="hero-eyebrow">PEARLWYN GROUP · INFRASTRUCTURE &amp; EQUIPMENT</span>
+            <span class="hero-eyebrow">PEARLWYN GROUP </span>
             <h1 class="hero-h1">POWER THAT<br />MOVES INFRA</h1>
           </div>
 
           <div class="hero-copy-col">
             <p class="hero-lead">
-              <strong>One Infrastructure Partner. Multiple Capabilities. Nationwide Reach.</strong>
+              One Infrastructure Partner. Multiple Capabilities. Nationwide Reach.
               Equipment deployment and execution-focused support across power, highways, mining, pipelines and utility projects.
             </p>
             <div class="hero-cta-row">
-              <a href="#contact" class="btn-pill btn-orange btn-hero">Request a Quote</a>
-              <a href="#services" class="btn-text-link">Explore Services <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+              <a href="contact.html#enquiry" class="btn-pill btn-orange btn-hero">BOOK EQUIPMENT</a>
+              <!-- <a href="services.html" class="btn-text-link">Explore Services <i data-lucide="arrow-right" aria-hidden="true"></i></a> -->
             </div>
           </div>
 
@@ -152,7 +165,7 @@
               <button type="button" class="switcher-btn" id="prevFleetBtn" aria-label="Previous equipment">
                 <i data-lucide="arrow-left" aria-hidden="true"></i>
               </button>
-              <a href="#fleet" class="switcher-jump" id="switcherJump">View Fleet</a>
+              <a href="fleet-equipment.html" class="switcher-jump" id="switcherJump">View Fleet</a>
               <button type="button" class="switcher-btn" id="nextFleetBtn" aria-label="Next equipment">
                 <i data-lucide="arrow-right" aria-hidden="true"></i>
               </button>
@@ -186,45 +199,26 @@
             <p class="about-copy">
               Our management team focuses on reliable equipment deployment, responsive coordination and efficient resource use—extending from conventional earthmoving to cable, telecom, gas and water pipeline civil works across India.
             </p>
-          </div>
-        </div>
 
-        <!-- Demo placeholder stats — replace with verified Pearlwyn Infra figures before launch -->
-        <div class="about-stats-bar" aria-label="Operational highlights">
-          <div class="about-stat-item">
-            <div class="about-stat-top">
-              <span class="about-stat-num" data-count="120" data-suffix="+">120+</span>
-              <i data-lucide="hard-hat" aria-hidden="true"></i>
+            <!-- Demo placeholder stats — replace with verified Pearlwyn Infra figures before launch -->
+            <div class="about-stats-inline" aria-label="Operational highlights">
+              <div class="about-stat-item">
+                <span class="about-stat-num" data-count="120" data-suffix="+">120+</span>
+                <span class="about-stat-label">Projects Supported</span>
+              </div>
+              <div class="about-stat-item">
+                <span class="about-stat-num" data-count="50" data-suffix="+">50+</span>
+                <span class="about-stat-label">Heavy Fleet Units</span>
+              </div>
+              <div class="about-stat-item">
+                <span class="about-stat-num" data-count="6" data-pad="true">06</span>
+                <span class="about-stat-label">Core Infra Sectors</span>
+              </div>
+              <div class="about-stat-item">
+                <span class="about-stat-num">24/7</span>
+                <span class="about-stat-label">Site Coordination</span>
+              </div>
             </div>
-            <strong class="about-stat-label">Projects Supported</strong>
-            <span class="about-stat-sub">Demo placeholder · Power, roads &amp; utilities</span>
-          </div>
-
-          <div class="about-stat-item">
-            <div class="about-stat-top">
-              <span class="about-stat-num" data-count="50" data-suffix="+">50+</span>
-              <i data-lucide="truck" aria-hidden="true"></i>
-            </div>
-            <strong class="about-stat-label">Heavy Fleet Units</strong>
-            <span class="about-stat-sub">Demo placeholder · Tippers, excavators &amp; lifts</span>
-          </div>
-
-          <div class="about-stat-item">
-            <div class="about-stat-top">
-              <span class="about-stat-num" data-count="6" data-pad="true">06</span>
-              <i data-lucide="layers" aria-hidden="true"></i>
-            </div>
-            <strong class="about-stat-label">Core Infra Sectors</strong>
-            <span class="about-stat-sub">Civil, power, telecom, pipeline &amp; mining</span>
-          </div>
-
-          <div class="about-stat-item">
-            <div class="about-stat-top">
-              <span class="about-stat-num">PAN-INDIA</span>
-              <i data-lucide="map-pin" aria-hidden="true"></i>
-            </div>
-            <strong class="about-stat-label">Operational Reach</strong>
-            <span class="about-stat-sub">Coordinated from Kerala headquarters</span>
           </div>
         </div>
       </div>
@@ -244,13 +238,14 @@
               <img src="assets/service-power.jpg" alt="Yellow aerial boom lift manlift operating at an electrical power substation" loading="lazy" />
             </div>
             <div class="service-card-body">
-              <span class="service-chip">POWER &amp; UTILITIES</span>
-              <h3 class="service-card-title">Power &amp; Electrical Infrastructure</h3>
-              <p class="service-card-desc">Power project civil works, electrical utility support, manlifts and aerial access platforms.</p>
-              <div class="service-card-actions">
-                <button type="button" class="service-detail-link" data-detail="power">View Capabilities</button>
-                <a href="#contact" class="service-quote-link" data-prefill-service="Power &amp; Electrical Infrastructure">Request Quote <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+              <div class="service-card-copy">
+                <span class="service-chip">POWER &amp; UTILITIES</span>
+                <h3 class="service-card-title">Power &amp; Electrical Infrastructure</h3>
+                <p class="service-card-desc">Power project civil works, utility support and aerial access equipment.</p>
               </div>
+              <a href="service-power.html" class="service-arrow-btn" aria-label="Explore Power &amp; Electrical Infrastructure">
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
             </div>
           </article>
 
@@ -259,13 +254,14 @@
               <img src="assets/service-telecom.jpg" alt="Excavated roadside trench with underground telecom fiber conduits and mini excavator" loading="lazy" />
             </div>
             <div class="service-card-body">
-              <span class="service-chip">TELECOM &amp; CABLE</span>
-              <h3 class="service-card-title">Telecom &amp; Cable Infrastructure</h3>
-              <p class="service-card-desc">Underground and overhead cable-related works, cable trenching, excavation and earthworks.</p>
-              <div class="service-card-actions">
-                <button type="button" class="service-detail-link" data-detail="telecom">View Capabilities</button>
-                <a href="#contact" class="service-quote-link" data-prefill-service="Telecom &amp; Cable Infrastructure">Request Quote <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+              <div class="service-card-copy">
+                <span class="service-chip">TELECOM &amp; CABLE</span>
+                <h3 class="service-card-title">Telecom &amp; Cable Infrastructure</h3>
+                <p class="service-card-desc">Cable trenching, excavation and underground or overhead cable-related works.</p>
               </div>
+              <a href="service-telecom.html" class="service-arrow-btn" aria-label="Explore Telecom &amp; Cable Infrastructure">
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
             </div>
           </article>
 
@@ -274,13 +270,14 @@
               <img src="assets/service-pipeline.jpg" alt="Large-diameter gas and water pipeline installation in a shored trench with yellow excavator" loading="lazy" />
             </div>
             <div class="service-card-body">
-              <span class="service-chip">GAS &amp; WATER</span>
-              <h3 class="service-card-title">Pipeline Infrastructure</h3>
-              <p class="service-card-desc">Gas and water pipeline installation support, trenching, backfilling and material handling.</p>
-              <div class="service-card-actions">
-                <button type="button" class="service-detail-link" data-detail="pipeline">View Capabilities</button>
-                <a href="#contact" class="service-quote-link" data-prefill-service="Pipeline Infrastructure">Request Quote <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+              <div class="service-card-copy">
+                <span class="service-chip">GAS &amp; WATER</span>
+                <h3 class="service-card-title">Pipeline Infrastructure</h3>
+                <p class="service-card-desc">Gas and water pipeline works, trenching, backfilling and material handling.</p>
               </div>
+              <a href="service-pipeline.html" class="service-arrow-btn" aria-label="Explore Pipeline Infrastructure">
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
             </div>
           </article>
 
@@ -289,13 +286,14 @@
               <img src="assets/service-major.jpg" alt="Highway viaduct ramps, graded roadbed, and concrete dam civil construction" loading="lazy" />
             </div>
             <div class="service-card-body">
-              <span class="service-chip">HIGHWAYS &amp; DAMS</span>
-              <h3 class="service-card-title">Major Infrastructure Projects</h3>
-              <p class="service-card-desc">Roads, NHAI highways, dams, canals, irrigation works and large-scale civil earthworks.</p>
-              <div class="service-card-actions">
-                <button type="button" class="service-detail-link" data-detail="major">View Capabilities</button>
-                <a href="#contact" class="service-quote-link" data-prefill-service="Major Infrastructure Projects">Request Quote <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+              <div class="service-card-copy">
+                <span class="service-chip">HIGHWAYS &amp; DAMS</span>
+                <h3 class="service-card-title">Major Infrastructure Projects</h3>
+                <p class="service-card-desc">Roads, NHAI highways, dams, canals, irrigation works and large-scale civil earthworks.</p>
               </div>
+              <a href="service-major.html" class="service-arrow-btn" aria-label="Explore Major Infrastructure Projects">
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
             </div>
           </article>
 
@@ -304,13 +302,14 @@
               <img src="assets/service-mining.jpg" alt="Yellow hydraulic excavator loading crushed rock into a heavy dump tipper truck at a quarry" loading="lazy" />
             </div>
             <div class="service-card-body">
-              <span class="service-chip">MINING &amp; QUARRY</span>
-              <h3 class="service-card-title">Mining &amp; Quarry Operations</h3>
-              <p class="service-card-desc">Excavation, earthmoving, heavy equipment deployment and bulk material transportation.</p>
-              <div class="service-card-actions">
-                <button type="button" class="service-detail-link" data-detail="mining">View Capabilities</button>
-                <a href="#contact" class="service-quote-link" data-prefill-service="Mining &amp; Quarry Operations">Request Quote <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+              <div class="service-card-copy">
+                <span class="service-chip">MINING &amp; QUARRY</span>
+                <h3 class="service-card-title">Mining &amp; Quarry Operations</h3>
+                <p class="service-card-desc">Excavation, earthmoving, heavy equipment deployment and bulk material transportation.</p>
               </div>
+              <a href="service-mining.html" class="service-arrow-btn" aria-label="Explore Mining &amp; Quarry Operations">
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
             </div>
           </article>
 
@@ -319,13 +318,14 @@
               <img src="assets/service-fleet.jpg" alt="Organized deployment yard of yellow excavators, 12-wheel tipper trucks and aerial boom lifts" loading="lazy" />
             </div>
             <div class="service-card-body">
-              <span class="service-chip">FLEET &amp; EQUIPMENT</span>
-              <h3 class="service-card-title">Heavy Equipment &amp; Fleet Supply</h3>
-              <p class="service-card-desc">BharatBenz 10-wheel and 12-wheel tippers, heavy excavators, breakers and aerial platforms.</p>
-              <div class="service-card-actions">
-                <a href="#fleet" class="service-detail-link">Explore Fleet</a>
-                <a href="#contact" class="service-quote-link" data-prefill-service="Fleet &amp; Equipment">Request Quote <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+              <div class="service-card-copy">
+                <span class="service-chip">FLEET &amp; EQUIPMENT</span>
+                <h3 class="service-card-title">Heavy Equipment &amp; Fleet Supply</h3>
+                <p class="service-card-desc">BharatBenz 10-wheel and 12-wheel tippers, heavy excavators, breakers and aerial platforms.</p>
               </div>
+              <a href="fleet-equipment.html" class="service-arrow-btn" aria-label="Explore Heavy Equipment &amp; Fleet Supply">
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
             </div>
           </article>
         </div>
@@ -353,8 +353,8 @@
             </div>
             <div class="fleet-body">
               <h3>BharatBenz 12-Wheel &amp; 10-Wheel Tippers</h3>
-              <p>Bulk material movement for suitable infrastructure and mining operations, plus site logistics and material transportation support.</p>
-              <a href="#contact" class="fleet-link" data-prefill-equipment="BharatBenz 12-wheel / 10-wheel tippers">Enquire About Tippers <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+              <p>Bulk material movement, site logistics and haulage support for infrastructure and mining operations.</p>
+              <a href="contact.html?service=Fleet%20%26%20Equipment&amp;equipment=BharatBenz%2012-wheel%20%2F%2010-wheel%20tippers#enquiry" class="fleet-link">Enquire Now <i data-lucide="arrow-right" aria-hidden="true"></i></a>
             </div>
           </article>
 
@@ -365,8 +365,8 @@
             </div>
             <div class="fleet-body">
               <h3>Heavy Excavators</h3>
-              <p>Excavation, trenching and earthmoving support across highway, pipeline, irrigation and civil project sites.</p>
-              <a href="#contact" class="fleet-link" data-prefill-equipment="Heavy excavators">Enquire About Excavators <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+              <p>Excavation, trenching and earthmoving support across highway, pipeline and civil project sites.</p>
+              <a href="contact.html?service=Fleet%20%26%20Equipment&amp;equipment=Heavy%20excavators#enquiry" class="fleet-link">Enquire Now <i data-lucide="arrow-right" aria-hidden="true"></i></a>
             </div>
           </article>
 
@@ -377,8 +377,8 @@
             </div>
             <div class="fleet-body">
               <h3>Excavators with Breaker Attachments</h3>
-              <p>Rock breaking and suitable heavy excavation applications for quarry, trenching and hard-strata site work.</p>
-              <a href="#contact" class="fleet-link" data-prefill-equipment="Excavators with breaker attachments">Enquire About Breakers <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+              <p>Rock breaking and heavy excavation support for quarry, trenching and hard-strata work.</p>
+              <a href="contact.html?service=Fleet%20%26%20Equipment&amp;equipment=Excavators%20with%20breaker%20attachments#enquiry" class="fleet-link">Enquire Now <i data-lucide="arrow-right" aria-hidden="true"></i></a>
             </div>
           </article>
 
@@ -389,8 +389,8 @@
             </div>
             <div class="fleet-body">
               <h3>Manlifts &amp; Aerial Work Platforms</h3>
-              <p>Access equipment for electricity boards, power projects and other suitable elevated work requirements.</p>
-              <a href="#contact" class="fleet-link" data-prefill-equipment="Manlifts &amp; aerial work platforms">Enquire About Manlifts <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+              <p>Aerial access equipment for electricity boards, power projects and elevated utility works.</p>
+              <a href="contact.html?service=Fleet%20%26%20Equipment&amp;equipment=Manlifts%20%26%20aerial%20work%20platforms#enquiry" class="fleet-link">Enquire Now <i data-lucide="arrow-right" aria-hidden="true"></i></a>
             </div>
           </article>
         </div>
@@ -451,7 +451,7 @@
           <p class="faq-note">
             Answers based on Pearlwyn Infra’s operational capabilities and quotation process. Specific deployment depends on project scope, site conditions and resource availability.
           </p>
-          <a href="#contact" class="btn-pill btn-orange">Send an Enquiry</a>
+          <a href="contact.html#enquiry" class="btn-pill btn-orange">Send an Enquiry</a>
         </div>
 
         <div class="faq-list" id="faqList">
@@ -531,7 +531,7 @@
               <span class="faq-icon" aria-hidden="true"><i data-lucide="plus"></i></span>
             </button>
             <div class="faq-answer">
-              <p>Use the enquiry form below to share your project location, scope, equipment type, expected start date and duration.</p>
+              <p>Use the <a href="contact.html#enquiry" class="inline-link">enquiry form</a> to share your project location, scope, equipment type, expected start date and duration.</p>
             </div>
           </div>
 
@@ -548,120 +548,33 @@
       </div>
     </section>
 
-    <!-- ENQUIRY CTA & QUOTATION FORM -->
-    <section class="contact-section" id="contact">
-      <div class="container contact-grid">
-        <div class="contact-info-col">
-          <span class="kicker-orange">REQUEST A PROJECT QUOTATION</span>
-          <h2 class="section-title">Let’s Discuss Your Next<br />Infrastructure Project</h2>
-          <p class="contact-lead">
-            Share your project location, scope and equipment requirements. Our team can discuss suitable support options and mobilisation arrangements.
-          </p>
-
-          <div class="hq-spec-list">
-            <div class="hq-row">
-              <span class="hq-label">PARENT GROUP</span>
-              <strong>Pearlwyn Group</strong>
-            </div>
-            <div class="hq-row">
-              <span class="hq-label">HEADQUARTERS</span>
-              <strong>Kerala, India</strong>
-            </div>
-            <div class="hq-row">
-              <span class="hq-label">OPERATIONAL FOCUS</span>
-              <strong>Nationwide across India</strong>
-            </div>
-            <div class="hq-row">
-              <span class="hq-label">EQUIPMENT SCOPE</span>
-              <strong>Supply, Rental &amp; Site Deployment (Subject to availability)</strong>
-            </div>
+    <!-- CLOSING CTA STRIP CARD -->
+    <section class="cta-strip" id="contact">
+      <div class="container">
+        <div class="cta-strip-card">
+          <div class="cta-strip-bg-slants" aria-hidden="true">
+            <span class="cta-slant cta-slant-soft"></span>
+            <span class="cta-slant cta-slant-gold"></span>
+            <span class="cta-slant cta-slant-corner"></span>
           </div>
-        </div>
-
-        <div class="contact-form-card">
-          <form id="enquiryForm" novalidate>
-            <div class="form-row-2">
-              <div class="form-field">
-                <label for="fullName">Full name <span class="req">*</span></label>
-                <input type="text" id="fullName" name="fullName" required placeholder="Your full name" />
+          <div class="cta-strip-grid">
+            <div class="cta-strip-lead">
+              <div class="cta-kicker-row">
+                <span class="kicker-orange">START A CONVERSATION</span>
+                <span class="cta-kicker-line" aria-hidden="true"></span>
               </div>
-              <div class="form-field">
-                <label for="company">Company / organisation</label>
-                <input type="text" id="company" name="company" placeholder="Organisation or contractor name" />
+              <h2 class="cta-strip-title">Let’s Discuss Your Next<br />Infrastructure Project</h2>
+            </div>
+            <div class="cta-strip-visual">
+              <div class="cta-strip-shadow" aria-hidden="true"></div>
+              <img src="assets/cta-tipper.png" alt="Yellow heavy construction tipper truck ready for infrastructure deployment" class="cta-strip-tipper" loading="lazy" width="1000" height="500" />
+            </div>
+            <div class="cta-strip-content">
+              <p class="section-subcopy">Share your project location, scope and equipment requirements. Our team can discuss suitable support options and mobilisation arrangements.</p>
+              <div class="hero-cta-row cta-strip-actions">
+                <a href="contact.html#enquiry" class="btn-pill btn-orange"><span>Contact Us</span><i data-lucide="arrow-right" aria-hidden="true"></i></a>
               </div>
             </div>
-
-            <div class="form-row-2">
-              <div class="form-field">
-                <label for="email">Business email <span class="req">*</span></label>
-                <input type="email" id="email" name="email" required placeholder="name@company.com" />
-              </div>
-              <div class="form-field">
-                <label for="phone">Phone number <span class="req">*</span></label>
-                <input type="tel" id="phone" name="phone" required placeholder="+91 XXXXX XXXXX" />
-              </div>
-            </div>
-
-            <div class="form-row-2">
-              <div class="form-field">
-                <label for="location">Project location (State &amp; City)</label>
-                <input type="text" id="location" name="location" placeholder="e.g., Kochi, Kerala" />
-              </div>
-              <div class="form-field">
-                <label for="service">Service required</label>
-                <select id="service" name="service">
-                  <option value="">Select a service category</option>
-                  <option value="Power &amp; Electrical Infrastructure">Power &amp; Electrical Infrastructure</option>
-                  <option value="Telecom &amp; Cable Infrastructure">Telecom &amp; Cable Infrastructure</option>
-                  <option value="Pipeline Infrastructure">Pipeline Infrastructure</option>
-                  <option value="Major Infrastructure Projects">Major Infrastructure Projects</option>
-                  <option value="Mining &amp; Quarry Operations">Mining &amp; Quarry Operations</option>
-                  <option value="Fleet &amp; Equipment">Fleet &amp; Equipment</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="form-row-3">
-              <div class="form-field">
-                <label for="equipment">Equipment type</label>
-                <input type="text" id="equipment" name="equipment" placeholder="Tipper, excavator, manlift..." />
-              </div>
-              <div class="form-field">
-                <label for="startDate">Expected start date</label>
-                <input type="date" id="startDate" name="startDate" />
-              </div>
-              <div class="form-field">
-                <label for="duration">Expected duration</label>
-                <select id="duration" name="duration">
-                  <option value="">Select duration</option>
-                  <option value="Short-term (under 1 month)">Short-term (under 1 month)</option>
-                  <option value="1 to 3 months">1 to 3 months</option>
-                  <option value="3 to 6 months">3 to 6 months</option>
-                  <option value="6+ months / long-term">6+ months / long-term</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="form-field">
-              <label for="details">Project details</label>
-              <textarea id="details" name="details" rows="3" placeholder="Describe project scope, quantities, site conditions and mobilisation requirements"></textarea>
-            </div>
-
-            <label class="consent-check">
-              <input type="checkbox" id="consent" name="consent" required />
-              <span>I consent to Pearlwyn Infra reviewing these project details to respond to my enquiry.</span>
-            </label>
-
-            <p class="form-error" id="formError" role="alert" hidden></p>
-
-            <button type="submit" class="btn-pill btn-orange btn-submit">Submit Project Enquiry</button>
-          </form>
-
-          <div class="form-success" id="formSuccess" hidden>
-            <span class="success-badge">ENQUIRY RECEIVED</span>
-            <h3>Thank you for contacting Pearlwyn Infra</h3>
-            <p>Thank you for contacting Pearlwyn Infra. Your project enquiry has been received. Our team will review the details and get in touch using the contact information you provided.</p>
-            <button type="button" class="btn-pill btn-dark" id="resetFormBtn">Submit Another Enquiry</button>
           </div>
         </div>
       </div>
@@ -690,15 +603,21 @@
             Pearlwyn Infra | Engineered for Execution. Committed to Infrastructure Progress.
           </p>
 
-          <div class="footer-icon-row" aria-label="Quick section shortcuts">
-            <a href="#services" class="footer-circle-btn" aria-label="Explore Services" title="Infrastructure Services">
-              <i data-lucide="building-2" aria-hidden="true"></i>
+          <div class="footer-icon-row" aria-label="Social media links">
+            <a href="https://www.facebook.com/" class="footer-circle-btn" aria-label="Facebook" title="Facebook" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="#1877F2" aria-hidden="true"><path d="M15.12 5.32H17V2.14A26.11 26.11 0 0 0 14.26 2c-2.72 0-4.58 1.66-4.58 4.7v2.62H6.61v3.56h3.07V22h3.68v-9.12h3.06l.46-3.56h-3.52V7.05c0-1.05.29-1.73 1.76-1.73z"/></svg>
             </a>
-            <a href="#fleet" class="footer-circle-btn" aria-label="Explore Fleet" title="Fleet &amp; Equipment">
-              <i data-lucide="truck" aria-hidden="true"></i>
+            <a href="https://www.instagram.com/" class="footer-circle-btn" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="footerIgGrad" cx="30%" cy="107%" r="150%"><stop offset="0%" stop-color="#fdf497"/><stop offset="5%" stop-color="#fdf497"/><stop offset="45%" stop-color="#fd5949"/><stop offset="60%" stop-color="#d6249f"/><stop offset="90%" stop-color="#285AEB"/></radialGradient></defs><path fill="url(#footerIgGrad)" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
             </a>
-            <a href="#contact" class="footer-circle-btn" aria-label="Request a Quote" title="Project Enquiry Form">
-              <i data-lucide="mail" aria-hidden="true"></i>
+            <a href="https://www.linkedin.com/" class="footer-circle-btn" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z"/></svg>
+            </a>
+            <a href="https://www.youtube.com/" class="footer-circle-btn" aria-label="YouTube" title="YouTube" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="#FF0000" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <a href="https://wa.me/910000000000" class="footer-circle-btn" aria-label="WhatsApp" title="WhatsApp" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5L2 22l5.156-1.359a9.92 9.92 0 0 0 4.875 1.281h.016c5.5 0 9.953-4.453 9.953-9.969A9.92 9.92 0 0 0 12.031 2zm5.813 14.125c-.25.703-1.453 1.344-2 1.422-.516.078-1.156.109-1.875-.125-.438-.141-.984-.328-1.688-.625-2.969-1.281-4.906-4.266-5.063-4.469-.141-.203-1.203-1.609-1.203-3.063 0-1.453.766-2.172 1.031-2.469.281-.297.609-.375.813-.375h.578c.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.109.203-.156.328-.313.516-.156.172-.328.391-.469.531-.156.156-.313.328-.141.641.188.313.813 1.344 1.75 2.172 1.203 1.078 2.219 1.406 2.531 1.563.313.156.5.125.688-.078.188-.219.797-.938 1.016-1.25.203-.313.422-.266.703-.156.297.109 1.844.875 2.156 1.031.313.156.516.234.594.359.078.141.078.797-.172 1.5z"/></svg>
             </a>
           </div>
         </div>
@@ -708,11 +627,11 @@
           <h3 class="footer-col-heading">Quick Links</h3>
           <nav class="footer-links-list" aria-label="Footer navigation">
             <a href="#top">Home</a>
-            <a href="#about">About Us</a>
-            <a href="#services">Services</a>
-            <a href="#fleet">Fleet &amp; Equipment</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="fleet-equipment.html">Fleet &amp; Equipment</a>
             <a href="#process">How We Work</a>
-            <a href="#contact">Contact Us</a>
+            <a href="contact.html">Contact Us</a>
           </nav>
         </div>
 
@@ -721,16 +640,16 @@
           <h3 class="footer-col-heading">Contact</h3>
           <ul class="footer-contact-list">
             <li>
+              <i data-lucide="phone" aria-hidden="true"></i>
+              <a href="tel:+910000000000">+91 00000 00000</a>
+            </li>
+            <li>
+              <i data-lucide="mail" aria-hidden="true"></i>
+              <a href="mailto:info@pearlwyninfra.com">info@pearlwyninfra.com</a>
+            </li>
+            <li>
               <i data-lucide="map-pin" aria-hidden="true"></i>
-              <span>Headquarters: Kerala, India</span>
-            </li>
-            <li>
-              <i data-lucide="globe" aria-hidden="true"></i>
-              <span>Operational Focus: Nationwide across India</span>
-            </li>
-            <li>
-              <i data-lucide="file-text" aria-hidden="true"></i>
-              <a href="#contact">Project Quotation &amp; Equipment Enquiry <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+              <span>Kerala, India</span>
             </li>
           </ul>
         </div>
@@ -741,7 +660,7 @@
           <span>© <span id="yearNow">2026</span> Pearlwyn Infra. All Rights Reserved.</span>
           <div class="footer-legal-links">
             <a href="#faq">FAQ</a>
-            <a href="#contact">Privacy &amp; Enquiry Notice</a>
+            <a href="contact.html#privacy">Privacy &amp; Enquiry Notice</a>
           </div>
         </div>
         <div class="footer-credit-row">
@@ -762,7 +681,7 @@
       <p class="modal-intro" id="modalIntro"></p>
       <ul class="modal-bullets" id="modalBullets"></ul>
       <div class="modal-footer">
-        <a href="#contact" class="btn-pill btn-orange" id="modalQuoteBtn">Request a Quote</a>
+        <a href="contact.html#enquiry" class="btn-pill btn-orange" id="modalQuoteBtn">Request a Quote</a>
         <a href="#fleet" class="btn-text-link" id="modalFleetBtn">Explore Fleet &amp; Equipment <i data-lucide="arrow-right" aria-hidden="true"></i></a>
       </div>
     </div>
